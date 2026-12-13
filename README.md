@@ -1,8 +1,6 @@
 # Unify
 
-opencog | singnet
-------- | -------
-[![CircleCI](https://circleci.com/gh/opencog/unify.svg?style=svg)](https://circleci.com/gh/opencog/unify) | [![CircleCI](https://circleci.com/gh/singnet/unify.svg?style=svg)](https://circleci.com/gh/singnet/unify)
+[![CircleCI](https://circleci.com/gh/opencog/unify.svg?style=svg)](https://circleci.com/gh/opencog/unify)
 
 Unify, the AtomSpace unifier, is an expression unifier for the AtomSpace.
 Given two expressions containing variables, it finds all terms that
